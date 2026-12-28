@@ -27,7 +27,3 @@ Use option 3. Existing department groups remain empty of new bulk assignments un
 - Requires follow-up controls for stable identifiers, source versioning, approvals, recoverability and audit evidence.
 
 The source-data discrepancy has been isolated upstream of import, but its precise origin and exception ownership are unresolved. No remediation or membership assignment is claimed as completed.
-
-## Related evidence
-
-[Day 1 lab report](../labs/day-01-foundation-and-reconciliation.md)
