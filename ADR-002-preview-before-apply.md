@@ -26,7 +26,3 @@ Use the third approach. First create a single security group to validate the cmd
 - Production automation should incorporate more restrictive approved authorization, stable identifiers, structured logging, retries, testing and change control.
 
 All eleven groups were created and verified after the preview and apply runs. Membership provisioning was deferred until identity correlation and eligibility can be validated.
-
-## Related evidence
-
-[Day 1 lab report](../labs/day-01-foundation-and-reconciliation.md)
