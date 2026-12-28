@@ -73,5 +73,3 @@ Reusable scripts and sanitized sample data will be added after review and testin
 ## Security and scope
 
 This is an independent training project, not a production deployment, a real company, an employer system, or a claim of regulatory compliance. The dataset is fictional. Tenant-specific identifiers, temporary passwords, tokens, private user exports and unredacted screenshots are excluded. Any future write operation will require review, testing and explicit approval within the lab.
-
-See the [SC-300 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-300) for the certification objectives that inform the project.
