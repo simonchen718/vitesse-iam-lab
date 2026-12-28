@@ -1,0 +1,27 @@
+# Keep all credential-bearing, raw/user-export, and local configuration files out of Git.
+# Review every file before staging or uploading; ignore rules are not a secret scanner.
+*.csv
+*.xlsx
+*.xls
+*.env
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.cer
+*.log
+*.clixml
+*.zip
+*.docx
+*.pdf
+*PRIVATE*
+*private*
+/private/
+/data/raw/
+/audit/raw/
+/config/local/
+/secrets/
+/screenshots/raw/
+.DS_Store
